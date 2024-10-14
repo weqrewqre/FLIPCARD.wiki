@@ -1,0 +1,3 @@
+# **We are proud to launch the card flipping memory challenge. Challenge rules: There are two countdowns. The first countdown requires you to forcibly remember the location information of the target picture, and the second countdown requires you to flip the target picture. Time is limited, so don't hesitate. This challenge is simple in form and is very beneficial for improving memory and concentration. It is suitable for people of all ages to try. I hope you will like it!**
+
+# **Email:tpad.vxiuwe@yahoo.com**
